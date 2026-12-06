@@ -1,0 +1,13 @@
+name: obspy
+channels:
+  - defaults
+dependencies:
+  - obspy
+  - spyder-kernels=3.0
+  - pysoundfile
+  - mutagen
+  - pandas
+  - networkx
+  - adjusttext
+  - pyqt
+prefix: /home/nanni/miniconda3/envs/obspy
